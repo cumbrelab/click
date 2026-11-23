@@ -8,9 +8,13 @@ Sitio estático de Click (Otavalo, Ecuador): landing principal y una página por
 index.html                         Landing principal (todo incluido en un solo archivo)
 favicon.svg                        Ícono de la pestaña
 propiedades/
-  casa-atuntaqui/index.html        Casa en Atuntaqui
-  casa-quichinche/index.html       Casa de campo en Quichinche
-  terreno-lomatica/index.html      Terreno en Lomatica
+  casa-atuntaqui/index.html
+  casa-quichinche/index.html
+  terreno-lomatica/index.html
+  casa-peguche/index.html
+  terreno-araque/index.html
+  depa-carolina-suite-1/index.html
+  depa-carolina-suite-2/index.html
   */img/                           Fotos de cada propiedad
 ```
 

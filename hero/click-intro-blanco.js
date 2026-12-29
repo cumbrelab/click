@@ -91,6 +91,8 @@
     mctx.font = '900 ' + fs + 'px Montserrat, system-ui, sans-serif';
     var widths = LET.map(function (l) { return mctx.measureText(l).width; });
     var track = -fs * 0.02, total = widths.reduce(function (a, b) { return a + b; }, 0) + track * 4;
+    if (total > w * 0.86) { fs = fs * (w * 0.86) / total; mctx.font = '900 ' + fs + 'px Montserrat, system-ui, sans-serif';
+      widths = LET.map(function (l) { return mctx.measureText(l).width; }); track = -fs * 0.02; total = widths.reduce(function (a, b) { return a + b; }, 0) + track * 4; }
     var x0 = (w - total) / 2, base = h / 2 + fs * 0.36;
     var iCx = x0 + widths[0] + widths[1] + track * 2 + widths[2] / 2, iCy = h / 2;
     var z = inout((t - 2.0) / 1.3), sc = Math.pow(90, z);

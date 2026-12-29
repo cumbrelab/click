@@ -103,6 +103,27 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-block:24px 40px;
 @media (max-width:720px){.head,.loc,.cta{grid-template-columns:1fr}.price{text-align:left}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{aspect-ratio:4/3}.nav .btn-ghost{display:none}}
 @media (prefers-reduced-motion:reduce){.ph img{transition:none}}
 html,body{margin:0}</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1514449550844520');
+fbq('track', 'PageView');
+document.addEventListener('click',function(ev){
+var a=ev.target.closest&&ev.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"]');
+if(a)fbq('track','Contact');
+},true);
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1514449550844520&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
